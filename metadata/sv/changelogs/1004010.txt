@@ -1,5 +1,5 @@
 .1.4.10
-   * Översatte skärmdumpar för fdroid
+   * Översatta skärmdumpar för fdroid
 
 1.4.9
    * Några mindre översättningskorrigeringar
