@@ -8,3 +8,8 @@
   * Gewinner und die höchsten Punkte grün anzeigen
   * Hardware-Zurück-Taste aktiviert, um das Spiel zu verlassen oder zum vorherigen Bildschirm zurückzukehren
   * Verbesserte polnische und Esperanto-Übersetzungen (von Verdulo)
+  * Fehlerbehebung: Die Sprachauswahl funktionierte manchmal nicht
+  * GPL3- und GitLab-Badges im Hintergrund hinzugefügt
+
+1.5.1
+  * Den Bildschirm etwas länger eingeschaltet lassen, solange das Spiel aktiv gespielt wird.
